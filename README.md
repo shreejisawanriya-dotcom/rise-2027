@@ -1,2 +1,1 @@
-# rise-2027
-RISE 2027 personal life system installable web app
+RISE 2027 Personal Life System. PWA installable on HTTPS. iPhone: Safari Share > Add to Home Screen. Android: Chrome > Install. Data is device-local, no sync. Export backups regularly. Set a phone alarm for daily reminder; app does not guarantee background scheduling.
